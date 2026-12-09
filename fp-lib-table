@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "AeroPDB")(type "KiCad")(uri "${KIPRJMOD}/AeroPDB.pretty")(options "")(descr "AeroPDB-6S project custom footprints"))
+)

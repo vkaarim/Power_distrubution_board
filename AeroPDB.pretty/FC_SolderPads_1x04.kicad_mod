@@ -1,0 +1,66 @@
+(footprint "FC_SolderPads_1x04"
+  (version 20241229)
+  (generator "pcbnew")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "4-pin FC direct-solder pad row (1.5x2.5mm, 2.54mm pitch)")
+  (tags "solder pad FC telemetry 1x04")
+
+  (property "Reference" "REF**" (at 0 -2.3 0)
+    (layer "F.SilkS")
+    (uuid "fd1820d8-6513-43cc-9855-928cf131d114")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "FC_SolderPads_1x04" (at 0 2.3 0)
+    (layer "F.Fab")
+    (uuid "2ebd2ece-ac56-4176-b822-bb318b1b8f38")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "52bd322a-f77f-462e-8e02-54003f199d5d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -5 -1.7)
+    (end 5 1.7)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "4f0ddaa6-0d61-469a-86f3-2b5658e12f4f")
+  )
+
+  (pad "1" smd roundrect
+    (at -3.81 0)
+    (size 1.5 2.5)
+    (layers "F.Cu" "F.Mask")
+    (roundrect_rratio 0.2)
+    (uuid "c61a28e6-6b10-41c4-8024-be148650b085")
+  )
+
+  (pad "2" smd roundrect
+    (at -1.27 0)
+    (size 1.5 2.5)
+    (layers "F.Cu" "F.Mask")
+    (roundrect_rratio 0.2)
+    (uuid "909a7f5c-9fa9-4105-aced-6fc72a8aa097")
+  )
+
+  (pad "3" smd roundrect
+    (at 1.27 0)
+    (size 1.5 2.5)
+    (layers "F.Cu" "F.Mask")
+    (roundrect_rratio 0.2)
+    (uuid "d0390f72-15f7-4552-8910-67188c6935b4")
+  )
+
+  (pad "4" smd roundrect
+    (at 3.81 0)
+    (size 1.5 2.5)
+    (layers "F.Cu" "F.Mask")
+    (roundrect_rratio 0.2)
+    (uuid "64fd4b6e-228b-451f-9328-e105167b9d65")
+  )
+
+)
